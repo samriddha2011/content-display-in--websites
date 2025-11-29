@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hero {
+            background: url("pexels-pixabay-531880.jpg") no-repeat center center/cover;
+            height: 400px;
+            position: relative;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4); /* Dark overlay */
+        }
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 5px;
+            z-index: 1;
+        }
+        .content {
+            background: #02e2ff;
+            color: rgba(38, 0, 255, 0.753);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 16px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-text">
+            IMAGE BACKGROUND WITH OVERLAY TEXT
+        </div>
+
+    </section>
+    <section>
+        <div class="content">
+            <h1>Welcome to Our Website</h1>
+            <p>This is a sample paragraph to demonstrate content styling with background color and text color.</p>
+        </div>
+    </section>
+</body>
+</html>
